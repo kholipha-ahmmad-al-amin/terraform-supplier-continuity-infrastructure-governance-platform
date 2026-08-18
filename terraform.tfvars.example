@@ -1,0 +1,7 @@
+supplier_id     = "SUP-247"
+operator_role   = "continuity-governor"
+approval_ticket = "BCP-247"
+primary_region  = "ap-south-1"
+recovery_region = "ap-southeast-1"
+rto_minutes     = 60
+current_state   = "risk-assessed"
